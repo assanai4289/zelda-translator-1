@@ -1,0 +1,1 @@
+# zelda-translator-1
